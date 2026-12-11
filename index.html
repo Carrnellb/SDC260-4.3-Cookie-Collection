@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!--
+    Assignment: SDC260 4.3 Guided Practice - Cookie Collection
+    Author: Carrnell Baskerville
+    Date: December 10, 2026
+    Purpose: Home page of the Golden Crumb Bakery storefront. It shows the bakery
+             menu (product cards are built by JavaScript) and a floating shopping
+             cart whose contents are saved in a browser cookie.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Crumb Bakery</title>
+    <!-- STEP 1 -->
+    <!-- Link the external stylesheet and script (defer runs the script after the HTML is parsed) -->
+    <link rel="stylesheet" href="GP_Cookie-Collection_StarterFile.css">
+    <script src="GP_Cookie-Collection_StarterFile.js" defer></script>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Golden Crumb Bakery</h1>
+        <p>Fresh pastries, artisan breads, and handcrafted desserts baked daily.</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Warm Pastries and Artisan Treats</h2>
+        <p>Experience handcrafted favorites baked fresh every morning.</p>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Bakery Product Section -->
+        <section id="menu" class="product-grid"></section>
+    </main>
+
+    <!-- Floating Shopping Cart -->
+
+    <!-- STEP 2 -->
+    <aside class="cart-window" aria-label="Shopping cart">
+
+        <!-- Cart Header -->
+        <button id="toggle-cart">
+            Cart (<span id="cart-count">0</span>)
+        </button>
+
+        <!-- Cart Body -->
+        <section id="cart-content">
+            <ul id="cart-items"></ul>
+            <p id="cart-total">Total: $0.00</p>
+        </section>
+    </aside>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>Golden Crumb Bakery &bull; Fresh comfort daily&trade; &bull; 7AM - 7PM</p>
+        <p>Owned and Operated by carbas9620 as of 2026</p>
+    </footer>
+</body>
+</html>

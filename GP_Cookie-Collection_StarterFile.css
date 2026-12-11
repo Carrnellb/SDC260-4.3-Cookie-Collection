@@ -1,3 +1,12 @@
+/*
+    Assignment: SDC260 4.3 Guided Practice - Cookie Collection
+    Author: Carrnell Baskerville
+    Date: December 10, 2026
+    Purpose: Styles for the Golden Crumb Bakery storefront: layout, product cards,
+             the floating shopping cart, the cart bounce animation and the
+             responsive rules for small screens.
+*/
+
 /* =========================================
       RESET 
 ========================================= */
@@ -209,6 +218,33 @@ button:focus {
 
 /* STEP 3 */
 
+/* Keyframes: the cart grows, shrinks slightly, then settles back to normal size */
+@keyframes bounce {
+    0% {
+        transform: scale(1);
+    }
+
+    30% {
+        transform: scale(1.1);
+    }
+
+    50% {
+        transform: scale(0.95);
+    }
+
+    70% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Class added by JavaScript to play the bounce animation once (0.5 seconds) */
+.bounce {
+    animation: bounce 0.5s ease;
+}
 
 /* =========================================
       FOOTER 
